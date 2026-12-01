@@ -1,0 +1,4 @@
+# SecureChat - Python 3.9 or newer
+cryptography>=45.0      # X25519, HKDF, AES-256-GCM, X.509 certificates (and native Argon2id as a fallback hasher)
+argon2-cffi>=23.1       # Argon2id password hashing (server) - preferred implementation
+PySide6>=6.6            # desktop interface (Qt 6). Not needed for server.py / certs.py / the backend tests
